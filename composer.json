@@ -1,0 +1,8 @@
+{
+  "name": "enterprise/d2c-subscription-box-customizer-symfony-php-v2026-b56",
+  "description": "D2C Recurring Subscription Box Customizer & Fulfillment - PHP 8.3 / Symfony 7 Enterprise Modular Framework",
+  "type": "project",
+  "require": {
+    "php": "^8.2"
+  }
+}
